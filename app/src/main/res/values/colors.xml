@@ -1,0 +1,14 @@
+<resources>
+    <color name="primary_light">#34578D</color>
+    <color name="primary_dark">#B2CBFF</color>
+    <color name="surface_light">#F9F9FF</color>
+    <color name="surface_dark">#14181F</color>
+    <color name="paper_light">#FFFFFF</color>
+    <color name="paper_dark">#1C2028</color>
+    <color name="ink_light">#1A1C20</color>
+    <color name="ink_dark">#E2E7F1</color>
+    <color name="muted_light">#414754</color>
+    <color name="muted_dark">#C3C7D3</color>
+    <color name="line_light">#C6CAD4</color>
+    <color name="line_dark">#424856</color>
+</resources>

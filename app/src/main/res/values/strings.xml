@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Clear Days</string>
+    <string name="clean_duration">%1$s clean</string>
+    <string name="detailed_notifications">Show tracker details</string>
+    <string name="choose_rgb">Choose color   %1$s</string>
+    <string name="milestone_today">Milestone · %1$s</string>
+    <string name="milestone_next">Next milestone · %1$s</string>
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <style name="Theme.ClearDays" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#305FC7</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="ClassicDark" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#96BAFF</item>
+        <item name="android:windowBackground">#111317</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="MaterialLight" parent="Theme.ClearDays">
+        <item name="android:colorAccent">@color/primary_light</item>
+        <item name="android:windowBackground">@color/surface_light</item>
+    </style>
+    <style name="MaterialDark" parent="ClassicDark">
+        <item name="android:colorAccent">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/surface_dark</item>
+    </style>
+</resources>
